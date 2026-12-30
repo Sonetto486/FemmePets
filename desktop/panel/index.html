@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>02 × Femme · 桌宠设置</title>
+<link rel="stylesheet" href="style.css">
+<script src="ui.js" defer></script>
+</head>
+<body>
+<aside>
+  <div class="brand">
+    <strong>02 <i>×</i> Femme</strong>
+    <span class="shine">✦</span><span class="shine">✧</span>
+    <img src="../web/expressions/02-hat.png" alt=""><img src="../web/expressions/Femme-hat.png" alt="">
+    <span class="love">♥</span>
+  </div>
+  <nav aria-label="设置页面"></nav>
+  <div class="spacer"></div>
+  <div id="login"></div>
+  <button id="exit">退出桌宠</button>
+</aside>
+<main>
+  <header><h1>基础设置</h1><button id="status"></button>
+    <div class="chrome"><button id="minimize" aria-label="最小化" title="最小化"></button><button id="close" aria-label="收起到托盘" title="收起到托盘，桌宠继续运行"></button></div>
+  </header>
+  <div id="pages"></div>
+  <footer><span id="save"></span><button id="reset">恢复默认</button></footer>
+</main>
+<div role="status" id="message" hidden></div>
+<dialog><h2>恢复默认设置？</h2><p>活动显示器、外观、声音和行为会恢复默认。开机自启保持不变。</p>
+<div><button id="cancel">取消</button><button id="confirm">恢复默认</button></div></dialog>
+</body></html>

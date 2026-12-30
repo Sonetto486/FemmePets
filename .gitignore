@@ -1,0 +1,14 @@
+node_modules/
+dist/
+wallpaper/
+desktop/web/
+qa/
+portable/
+release/
+*.log
+*.local
+*.zip
+*.exe
+.env*
+.DS_Store
+Thumbs.db

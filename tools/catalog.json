@@ -1,0 +1,922 @@
+{
+  "preview": false,
+  "runs": {
+    "02": [],
+    "Femme": [
+      "FM-013",
+      "FM-033",
+      "FM-145"
+    ]
+  },
+  "clips": [
+    {
+      "id": "Z2-001",
+      "role": 0,
+      "tone": "自然",
+      "hot": false,
+      "family": "Z2-001",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-004",
+      "role": 0,
+      "tone": "温柔",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-010",
+      "role": 0,
+      "tone": "撒娇",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-011",
+      "role": 0,
+      "tone": "轻声",
+      "hot": false,
+      "family": "Z2-011",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-020",
+      "role": 0,
+      "tone": "温柔",
+      "hot": false,
+      "family": "Z2-020",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-023",
+      "role": 0,
+      "tone": "调皮",
+      "hot": false,
+      "family": "Z2-023",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-030",
+      "role": 0,
+      "tone": "开心",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-031",
+      "role": 0,
+      "tone": "调皮",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-045",
+      "role": 0,
+      "tone": "自然",
+      "hot": false,
+      "family": "Z2-045",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-046",
+      "role": 0,
+      "tone": "调皮",
+      "hot": false,
+      "family": "Z2-025",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-047",
+      "role": 0,
+      "tone": "开心",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-048",
+      "role": 0,
+      "tone": "开心",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-049",
+      "role": 0,
+      "tone": "呼喊",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-051",
+      "role": 0,
+      "tone": "疑问",
+      "hot": false,
+      "family": "Z2-051",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-053",
+      "role": 0,
+      "tone": "调皮",
+      "hot": false,
+      "family": "Z2-052",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-064",
+      "role": 0,
+      "tone": "委屈",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-067",
+      "role": 0,
+      "tone": "开心",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-068",
+      "role": 0,
+      "tone": "开心",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-089",
+      "role": 0,
+      "tone": "呼喊",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-090",
+      "role": 0,
+      "tone": "委屈",
+      "hot": false,
+      "family": "Z2-011",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-107",
+      "role": 0,
+      "tone": "调皮",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-108",
+      "role": 0,
+      "tone": "开心",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-114",
+      "role": 0,
+      "tone": "温柔",
+      "hot": false,
+      "family": "Z2-003",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-115",
+      "role": 0,
+      "tone": "委屈",
+      "hot": false,
+      "family": "Z2-003",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-117",
+      "role": 0,
+      "tone": "调皮",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-122",
+      "role": 0,
+      "tone": "呼喊",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-123",
+      "role": 0,
+      "tone": "调皮",
+      "hot": false,
+      "family": "Z2-008",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-124",
+      "role": 0,
+      "tone": "温柔",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-145",
+      "role": 0,
+      "tone": "温柔",
+      "hot": false,
+      "family": "Z2-145",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "Z2-174",
+      "role": 0,
+      "tone": "调皮",
+      "hot": false,
+      "family": "Z2-017",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-001",
+      "role": 1,
+      "tone": "温柔",
+      "hot": false,
+      "family": "FM-001",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-002",
+      "role": 1,
+      "tone": "调皮",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-004",
+      "role": 1,
+      "tone": "开心",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-006",
+      "role": 1,
+      "tone": "撒娇",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-013",
+      "role": 1,
+      "tone": "撒娇",
+      "hot": false,
+      "family": "FM-013",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-014",
+      "role": 1,
+      "tone": "撒娇",
+      "hot": false,
+      "family": "FM-014",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-015",
+      "role": 1,
+      "tone": "撒娇",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-020",
+      "role": 1,
+      "tone": "撒娇",
+      "hot": false,
+      "family": "FM-020",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-021",
+      "role": 1,
+      "tone": "疑问",
+      "hot": false,
+      "family": "FM-021",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-025",
+      "role": 1,
+      "tone": "撒娇",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-032",
+      "role": 1,
+      "tone": "开心",
+      "hot": false,
+      "family": "FM-027",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-033",
+      "role": 1,
+      "tone": "调皮",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-034",
+      "role": 1,
+      "tone": "调皮",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-035",
+      "role": 1,
+      "tone": "调皮",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-041",
+      "role": 1,
+      "tone": "撒娇",
+      "hot": false,
+      "family": "FM-041",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-070",
+      "role": 1,
+      "tone": "自然",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-080",
+      "role": 1,
+      "tone": "开心",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-089",
+      "role": 1,
+      "tone": "呼喊",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-091",
+      "role": 1,
+      "tone": "呼喊",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-093",
+      "role": 1,
+      "tone": "委屈",
+      "hot": false,
+      "family": "FM-041",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-095",
+      "role": 1,
+      "tone": "撒娇",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-098",
+      "role": 1,
+      "tone": "疑问",
+      "hot": false,
+      "family": "FM-098",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-106",
+      "role": 1,
+      "tone": "呼喊",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-108",
+      "role": 1,
+      "tone": "开心",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-109",
+      "role": 1,
+      "tone": "撒娇",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-114",
+      "role": 1,
+      "tone": "呼喊",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-115",
+      "role": 1,
+      "tone": "开心",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-120",
+      "role": 1,
+      "tone": "温柔",
+      "hot": false,
+      "family": "FM-057",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-121",
+      "role": 1,
+      "tone": "呼喊",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-125",
+      "role": 1,
+      "tone": "撒娇",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-126",
+      "role": 1,
+      "tone": "撒娇",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-127",
+      "role": 1,
+      "tone": "撒娇",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-128",
+      "role": 1,
+      "tone": "自然",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-134",
+      "role": 1,
+      "tone": "开心",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-144",
+      "role": 1,
+      "tone": "撒娇",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-145",
+      "role": 1,
+      "tone": "委屈",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-146",
+      "role": 1,
+      "tone": "委屈",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-147",
+      "role": 1,
+      "tone": "委屈",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-154",
+      "role": 1,
+      "tone": "调皮",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "FM-157",
+      "role": 1,
+      "tone": "撒娇",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": []
+    },
+    {
+      "id": "TR-FM-013",
+      "role": 1,
+      "tone": "原生连声",
+      "hot": false,
+      "family": "",
+      "triple": true,
+      "members": [
+        "FM-013",
+        "FM-014",
+        "FM-015"
+      ]
+    },
+    {
+      "id": "TR-FM-033",
+      "role": 1,
+      "tone": "原生连声",
+      "hot": false,
+      "family": "",
+      "triple": true,
+      "members": [
+        "FM-033",
+        "FM-034",
+        "FM-035"
+      ]
+    },
+    {
+      "id": "TR-FM-145",
+      "role": 1,
+      "tone": "原生连声",
+      "hot": false,
+      "family": "",
+      "triple": true,
+      "members": [
+        "FM-145",
+        "FM-146",
+        "FM-147"
+      ]
+    },
+    {
+      "id": "DU-002",
+      "role": 2,
+      "tone": "合声",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-010",
+        "FM-006"
+      ]
+    },
+    {
+      "id": "DU-005",
+      "role": 2,
+      "tone": "合声",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-047",
+        "FM-108"
+      ]
+    },
+    {
+      "id": "DU-006",
+      "role": 2,
+      "tone": "合声",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-067",
+        "FM-080"
+      ]
+    },
+    {
+      "id": "DU-007",
+      "role": 2,
+      "tone": "合声",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-089",
+        "FM-091"
+      ]
+    },
+    {
+      "id": "DU-009",
+      "role": 2,
+      "tone": "合声",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-004",
+        "FM-001"
+      ]
+    },
+    {
+      "id": "DU-013",
+      "role": 2,
+      "tone": "合声",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-068",
+        "FM-114"
+      ]
+    },
+    {
+      "id": "DU-016",
+      "role": 2,
+      "tone": "合声",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-051",
+        "FM-098"
+      ]
+    },
+    {
+      "id": "DU-017",
+      "role": 2,
+      "tone": "合声",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-090",
+        "FM-093"
+      ]
+    },
+    {
+      "id": "DU-018",
+      "role": 2,
+      "tone": "合声",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-020",
+        "FM-001"
+      ]
+    },
+    {
+      "id": "DU-020",
+      "role": 2,
+      "tone": "合声",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-001",
+        "FM-114"
+      ]
+    },
+    {
+      "id": "DU-022",
+      "role": 2,
+      "tone": "合声",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-123",
+        "FM-032"
+      ]
+    },
+    {
+      "id": "DU-024",
+      "role": 2,
+      "tone": "合声",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-011",
+        "FM-098"
+      ]
+    },
+    {
+      "id": "DU-025",
+      "role": 2,
+      "tone": "合声",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-010",
+        "FM-020"
+      ]
+    },
+    {
+      "id": "DU-026",
+      "role": 2,
+      "tone": "合声",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-068",
+        "FM-004"
+      ]
+    },
+    {
+      "id": "DU-027",
+      "role": 2,
+      "tone": "合声",
+      "hot": false,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-020",
+        "FM-041"
+      ]
+    },
+    {
+      "id": "DU-032",
+      "role": 2,
+      "tone": "合声",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-067",
+        "FM-108"
+      ]
+    },
+    {
+      "id": "DU-039",
+      "role": 2,
+      "tone": "合声",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-067",
+        "FM-115"
+      ]
+    },
+    {
+      "id": "DU-047",
+      "role": 2,
+      "tone": "合声",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-067",
+        "FM-134"
+      ]
+    },
+    {
+      "id": "DU-049",
+      "role": 2,
+      "tone": "合声",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-030",
+        "FM-089"
+      ]
+    },
+    {
+      "id": "DU-053",
+      "role": 2,
+      "tone": "合声",
+      "hot": true,
+      "family": "",
+      "triple": false,
+      "members": [
+        "Z2-031",
+        "FM-134"
+      ]
+    }
+  ]
+}

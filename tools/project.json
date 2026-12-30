@@ -1,0 +1,446 @@
+{
+  "title": "02 × Femme",
+  "type": "web",
+  "file": "index.html",
+  "description": "本作品是《酒鬼女神的酒诡》与《DARLING in the FRANXX》的非官方二次创作，仅供个人非商业演示。",
+  "general": {
+    "properties": {
+      "duoHeader": {
+        "type": "image",
+        "alignment": "fit",
+        "image": "assets/duo.png",
+        "text": "✦ 02 × Femme ✦",
+        "order": 100,
+        "index": 0
+      },
+      "voiceMode": {
+        "text": "声音模式",
+        "order": 101,
+        "type": "combo",
+        "value": "1",
+        "options": [
+          {
+            "label": "静音",
+            "value": "0"
+          },
+          {
+            "label": "仅互动",
+            "value": "1"
+          },
+          {
+            "label": "陪伴",
+            "value": "2"
+          },
+          {
+            "label": "热闹",
+            "value": "3"
+          }
+        ],
+        "condition": "(show0.value == true || show1.value == true) && restLock.value == false",
+        "index": 1
+      },
+      "voiceHint0": {
+        "type": "text",
+        "text": "关闭所有声音。",
+        "condition": "(show0.value == true || show1.value == true) && voiceMode.value == \"0\" && restLock.value == false",
+        "order": 102,
+        "index": 2
+      },
+      "voiceHint1": {
+        "type": "text",
+        "text": "仅在用鼠标与角色互动时发声。",
+        "condition": "(show0.value == true || show1.value == true) && voiceMode.value == \"1\" && restLock.value == false",
+        "order": 103,
+        "index": 3
+      },
+      "voiceHint2": {
+        "type": "text",
+        "text": "偶尔主动叫你，碰撞时一起喊 Darling。重启后仍会主动发声。",
+        "condition": "(show0.value == true || show1.value == true) && voiceMode.value == \"2\" && restLock.value == false",
+        "order": 104,
+        "index": 4
+      },
+      "voiceHint3": {
+        "type": "text",
+        "text": "经常主动叫你，更容易互动。重启后仍会主动发声。",
+        "condition": "(show0.value == true || show1.value == true) && voiceMode.value == \"3\" && restLock.value == false",
+        "order": 105,
+        "index": 5
+      },
+      "voiceVolume": {
+        "text": "音量 (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "value": 45,
+        "order": 106,
+        "condition": "(show0.value == true || show1.value == true) && voiceMode.value != \"0\" && restLock.value == false",
+        "index": 6
+      },
+      "party": {
+        "type": "bool",
+        "text": "一起狂欢！",
+        "value": false,
+        "order": 107,
+        "condition": "restLock.value == false",
+        "index": 7
+      },
+      "partyHelp": {
+        "type": "text",
+        "text": "增加互动和定时彩蛋，保留声音设置。单只也能玩，隐藏两只时暂停。",
+        "condition": "party.value == true && restLock.value == false",
+        "order": 108,
+        "index": 8
+      },
+      "lineZero": {
+        "type": "divider",
+        "text": "02",
+        "style": "shimmer",
+        "color": "0.39 0.83 0.83",
+        "condition": "restLock.value == false",
+        "order": 109,
+        "index": 9
+      },
+      "show0": {
+        "order": 110,
+        "text": "显示 02",
+        "type": "bool",
+        "value": true,
+        "index": 10
+      },
+      "size0": {
+        "text": "大小 (%)",
+        "order": 111,
+        "type": "slider",
+        "value": 100,
+        "min": 40,
+        "max": 180,
+        "condition": "show0.value == true",
+        "index": 11
+      },
+      "speed0": {
+        "text": "移速 (%)",
+        "order": 112,
+        "type": "slider",
+        "value": 90,
+        "min": 0,
+        "max": 300,
+        "condition": "show0.value == true && restLock.value == false",
+        "index": 12
+      },
+      "hat0": {
+        "text": "圣诞帽",
+        "order": 113,
+        "type": "bool",
+        "value": true,
+        "condition": "show0.value == true",
+        "index": 13
+      },
+      "lineFemme": {
+        "type": "divider",
+        "text": "Femme",
+        "style": "shimmer",
+        "color": "1 0.63 0.74",
+        "order": 114,
+        "index": 14
+      },
+      "show1": {
+        "order": 115,
+        "text": "显示 Femme",
+        "type": "bool",
+        "value": true,
+        "index": 15
+      },
+      "size1": {
+        "text": "大小 (%)",
+        "order": 116,
+        "type": "slider",
+        "value": 100,
+        "min": 40,
+        "max": 180,
+        "condition": "show1.value == true",
+        "index": 16
+      },
+      "speed1": {
+        "text": "移速 (%)",
+        "order": 117,
+        "type": "slider",
+        "value": 110,
+        "min": 0,
+        "max": 300,
+        "condition": "show1.value == true && restLock.value == false",
+        "index": 17
+      },
+      "hat1": {
+        "text": "圣诞帽",
+        "order": 118,
+        "type": "bool",
+        "value": true,
+        "condition": "show1.value == true",
+        "index": 18
+      },
+      "lineSettings": {
+        "type": "divider",
+        "text": "休息与高级设置",
+        "style": "notch",
+        "order": 119,
+        "index": 19
+      },
+      "restLock": {
+        "type": "bool",
+        "text": "休息模式",
+        "value": false,
+        "order": 120,
+        "index": 20
+      },
+      "restLockHelp": {
+        "type": "text",
+        "text": "已静音，鼠标无法唤醒。关闭休息模式后恢复互动。",
+        "condition": "restLock.value == true",
+        "order": 121,
+        "index": 21
+      },
+      "advanced": {
+        "order": 122,
+        "text": "高级设置",
+        "type": "bool",
+        "value": false,
+        "index": 22
+      },
+      "background": {
+        "order": 123,
+        "text": "自定义背景",
+        "type": "file",
+        "filetype": "image",
+        "value": "",
+        "index": 23,
+        "condition": "advanced.value == true"
+      },
+      "framingTip": {
+        "type": "text",
+        "text": "先退出全屏，再按 F10 进入迷你模式，边看边调整。",
+        "condition": "advanced.value == true && background.value != \"\"",
+        "order": 124,
+        "index": 24
+      },
+      "imageZoom": {
+        "text": "图片缩放 (%)",
+        "order": 125,
+        "type": "slider",
+        "condition": "advanced.value == true && background.value != \"\"",
+        "value": 100,
+        "min": 1,
+        "max": 300,
+        "index": 25
+      },
+      "imageX": {
+        "text": "水平位置 (%)",
+        "order": 126,
+        "type": "slider",
+        "condition": "advanced.value == true && background.value != \"\"",
+        "value": 50,
+        "min": 0,
+        "max": 100,
+        "index": 26
+      },
+      "imageY": {
+        "text": "垂直位置 (%)",
+        "order": 127,
+        "type": "slider",
+        "condition": "advanced.value == true && background.value != \"\"",
+        "value": 50,
+        "min": 0,
+        "max": 100,
+        "index": 27
+      },
+      "light": {
+        "order": 128,
+        "text": "背景亮度 (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 10,
+        "max": 150,
+        "index": 28,
+        "condition": "advanced.value == true"
+      },
+      "lineBackground": {
+        "type": "divider",
+        "text": "行为",
+        "style": "notch",
+        "order": 129,
+        "index": 29,
+        "condition": "advanced.value == true && (show0.value == true || show1.value == true)"
+      },
+      "frameLimit": {
+        "text": "帧率上限",
+        "order": 130,
+        "type": "combo",
+        "value": "0",
+        "options": [
+          {
+            "label": "跟随 Wallpaper Engine（推荐）",
+            "value": "0"
+          },
+          {
+            "label": "30 FPS",
+            "value": "30"
+          },
+          {
+            "label": "60 FPS",
+            "value": "60"
+          },
+          {
+            "label": "120 FPS",
+            "value": "120"
+          }
+        ],
+        "condition": "advanced.value == true && (show0.value == true || show1.value == true)",
+        "index": 30
+      },
+      "rate": {
+        "text": "整体速度",
+        "order": 131,
+        "type": "combo",
+        "value": "1",
+        "options": [
+          {
+            "label": "0.1×",
+            "value": "0.1"
+          },
+          {
+            "label": "0.25×",
+            "value": "0.25"
+          },
+          {
+            "label": "0.5×",
+            "value": "0.5"
+          },
+          {
+            "label": "1×",
+            "value": "1"
+          },
+          {
+            "label": "2×",
+            "value": "2"
+          },
+          {
+            "label": "5×",
+            "value": "5"
+          },
+          {
+            "label": "10×",
+            "value": "10"
+          }
+        ],
+        "condition": "advanced.value == true && (show0.value == true || show1.value == true)",
+        "index": 31
+      },
+      "collisions": {
+        "text": "双人碰撞",
+        "order": 132,
+        "type": "bool",
+        "value": true,
+        "condition": "advanced.value == true && show0.value == true && show1.value == true",
+        "index": 32
+      },
+      "interest": {
+        "order": 133,
+        "text": "鼠标吸引 (%)",
+        "type": "slider",
+        "value": 65,
+        "min": 0,
+        "max": 100,
+        "condition": "advanced.value == true && (show0.value == true || show1.value == true)",
+        "index": 33
+      },
+      "fallChance": {
+        "type": "combo",
+        "text": "自主掉落频率",
+        "condition": "advanced.value == true && (show0.value == true || show1.value == true)",
+        "options": [
+          {
+            "label": "关闭",
+            "value": "0"
+          },
+          {
+            "label": "偶尔",
+            "value": "5"
+          },
+          {
+            "label": "正常",
+            "value": "15"
+          },
+          {
+            "label": "频繁",
+            "value": "35"
+          }
+        ],
+        "value": "15",
+        "order": 134,
+        "index": 34
+      },
+      "rest": {
+        "order": 135,
+        "text": "空闲时休息",
+        "type": "bool",
+        "value": true,
+        "condition": "advanced.value == true && (show0.value == true || show1.value == true) && restLock.value == false",
+        "index": 35
+      },
+      "restSeconds": {
+        "type": "slider",
+        "text": "休息前等待时间（秒）",
+        "min": 30,
+        "max": 600,
+        "value": 180,
+        "condition": "advanced.value == true && (show0.value == true || show1.value == true) && rest.value == true && restLock.value == false",
+        "order": 136,
+        "index": 36
+      },
+      "special": {
+        "order": 137,
+        "text": "定时彩蛋 · 同步蠕动与双双掉落",
+        "type": "bool",
+        "value": true,
+        "condition": "advanced.value == true && show0.value == true && show1.value == true",
+        "index": 37
+      },
+      "specialFrequency": {
+        "order": 138,
+        "text": "彩蛋频率",
+        "type": "combo",
+        "value": "1",
+        "options": [
+          {
+            "label": "偶尔",
+            "value": "0"
+          },
+          {
+            "label": "标准",
+            "value": "1"
+          },
+          {
+            "label": "频繁",
+            "value": "2"
+          }
+        ],
+        "condition": "advanced.value == true && show0.value == true && show1.value == true && special.value == true",
+        "index": 38
+      },
+      "normalIntervals": {
+        "type": "text",
+        "text": "偶尔 / 标准 / 频繁\n20–45 分钟 / 10–25 分钟 / 3–8 分钟",
+        "condition": "advanced.value == true && show0.value == true && show1.value == true && special.value == true && party.value == false",
+        "order": 139,
+        "index": 39
+      },
+      "partyIntervals": {
+        "type": "text",
+        "text": "偶尔 / 标准 / 频繁\n2–4 分钟 / 45–90 秒 / 15–30 秒",
+        "condition": "advanced.value == true && show0.value == true && show1.value == true && special.value == true && party.value == true && restLock.value == false",
+        "order": 140,
+        "index": 40
+      }
+    }
+  }
+}
